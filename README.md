@@ -1,4 +1,3 @@
-:wave:  Hello, I'm Haseeb!
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
@@ -39,8 +38,7 @@ Here are the technologies I'm currently learning:
 
 :link: My Repository Links:
 1. **[Haseeb0910](https://github.com/Haseeb0910/Haseeb0910)** - My GitHub profile README (you're looking at it!)
-2. **[my-first-repo](https://github.com/Haseeb0910/my-first-repo.git)** - My first repository for learning Git and GitHub
-3. **[AICT-Project-](https://github.com/Haseeb0910/AICT-Project-.git)** - Restaurant website project using HTML and CSS
+2. **[AICT-Project-](https://github.com/Haseeb0910/AICT-Project-.git)** - Restaurant website project using HTML and CSS
 
 :bar_chart: Projects Table
 | Project Name | Description | Technologies Used |
