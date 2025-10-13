@@ -1,77 +1,70 @@
-
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
 *"The expert in anything was once a beginner." - Helen Hayes*
 
 ---
 
- :book:  Table of Contents
+## Table of Contents
 - [About Me](#about-me)
-- [Skills](#-skills)
-- [My Projects](#-my-projects)
-- [GitHub Stats](#-github-stats)
-- [Goals Checklist](#-goals-checklist)
-- [Contact Me](#-contact-me)
+- [Skills](#skills)
+- [Projects](#projects)
+- [GitHub Stats](#github-stats)
+- [Goals](#goals)
+- [Contact](#contact)
 
 ## About Me
 
-**Full Name:** Muhammad Haseeb ur Rehman  
-**University:** University of the Punjab  
-**Department:** Data Science
+**Muhammad Haseeb ur Rehman**  
+:mortar_board: **University of the Punjab** - Data Science
 
-I'm an aspiring Data Scientist passionate about uncovering insights from data and building intelligent solutions. My journey began with curiosity about how data shapes our digital world, from recommendation systems to predictive analytics. I enjoy transforming raw data into meaningful stories and actionable insights.
+Aspiring Data Scientist with a strong foundation in data analysis and machine learning principles. Passionate about transforming complex datasets into actionable insights and building intelligent solutions. Currently focused on developing expertise in predictive modeling and data-driven decision making.
 
-**Interests:** Machine Learning, Data Analysis, Statistical Modeling, Data Visualization  
-**Goals:** Become a Data Scientist and contribute to AI-driven solutions that solve real-world problems
+:mag: **Interests:** Machine Learning, Statistical Analysis, Data Visualization, Predictive Modeling  
+**Career Goals:** Data Scientist specializing in AI-driven solutions for real-world challenges
 
-:hammer_and_wrench: Skills
+## Skills
 
-Here are the technologies I'm currently learning:
+:computer: **Programming Languages:** Python, C++, HTML/CSS  
+**Tools & Technologies:** Git, GitHub, VS Code  
+**Core Concepts:** Object-Oriented Programming, Data Structures, Statistical Analysis
 
-- :computer: **Programming Languages:** Python, C++, HTML/CSS
-- :wrench: **Tools & Technologies:** Git, GitHub, VS Code
-- :books: **Concepts:** Object-Oriented Programming, Data Structures
+## Projects
 
-:file_folder: My Projects
+### Repository Links
+1. [:memo: GitHub Profile README](https://github.com/Haseeb0910/Haseeb0910) - Professional profile documentation
+2. [:fork_and_knife: AICT Restaurant Project](https://github.com/Haseeb0910/AICT-Project-) - Web development project implementing restaurant website functionality
+3. [:game_die: Tic Tac Toe Game](https://github.com/Haseeb0910/Tic-Tac-Toe) - Interactive command-line game implementation
 
-> Here are some repositories I'm working on:
+### Project Overview
+| Project | Description | Technologies |
+|---------|-------------|-------------|
+| :memo: GitHub Profile | Professional portfolio documentation | Markdown, GitHub |
+| :fork_and_knife: Restaurant Website | Interactive web application | HTML, CSS |
+| :game_die: Tic Tac Toe | Command-line game with player vs computer functionality | Python |
 
-:link: My Repository Links:
-1. **[Haseeb0910](https://github.com/Haseeb0910/Haseeb0910)** - My GitHub profile README (you're looking at it!)
-2. **[AICT-Project-](https://github.com/Haseeb0910/AICT-Project-.git)** - Restaurant website project using HTML and CSS
+## GitHub Stats
 
-:bar_chart: Projects Table
-| Project Name | Description | Technologies Used |
-|-------------|-------------|------------------|
-| Profile README | My personal GitHub introduction | Markdown, GitHub |
-| *AICT-PROJECT* | *Restraunt Website* | *HTML , CSS* |
-
-:bar_chart: GitHub Stats
-
-![Haseeb's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Haseeb0910&show_icons=true&theme=radical)
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=Haseeb0910&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Haseeb0910&layout=compact&theme=radical)
 
-:white_check_mark: Goals Checklist
+## Goals
 
-Here's what I'm currently working on:
+**Current Learning Objectives:**
+- :white_check_mark: Develop professional GitHub profile
+- :white_check_mark: Master Markdown documentation
+- :black_square_button: Complete Python data analysis project
+- :black_square_button: Advance web development capabilities
+- :black_square_button: Contribute to open-source community
+- :black_square_button: Build comprehensive portfolio website
+- :black_square_button: Implement API integration projects
+- :black_square_button: Master database management systems
 
-- [x] Create my GitHub profile README
-- [x] Learn basic Markdown syntax
-- [ ] Complete my first Python project
-- [ ] Learn web development fundamentals
-- [ ] Contribute to an open-source project
-- [ ] Build a personal portfolio website
-- [ ] Learn about APIs and how to use them
-- [ ] Understand database concepts
+## Contact
 
-:sparkles: Contact Me
-
-Let's connect! Feel free to reach out:
-
-- :email: **Email:** [haseeburrehman1098@gmail.com]
-- :briefcase: **LinkedIn:** [https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/]
+:email: **Email:** haseeburrehman1098@gmail.com  
+**LinkedIn:** [Haseeb Ur Rehman](https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/)
 
 ---
 
-:star: *Don't forget to star my repositories if you find them interesting!*
+:star: *Exploring the intersection of data and innovation*
