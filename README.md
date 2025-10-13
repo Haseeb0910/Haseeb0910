@@ -17,7 +17,7 @@
 ## About Me
 
 **Full Name:** Muhammad Haseeb ur Rehman  
-**University:** University of the Punjab
+**University:** University of the Punjab  
 **Department:** Data Science
 
 I'm an aspiring Data Scientist passionate about uncovering insights from data and building intelligent solutions. My journey began with curiosity about how data shapes our digital world, from recommendation systems to predictive analytics. I enjoy transforming raw data into meaningful stories and actionable insights.
@@ -32,7 +32,6 @@ Here are the technologies I'm currently learning:
 - 💻 **Programming Languages:** Python, C++, HTML/CSS
 - 🔧 **Tools & Technologies:** Git, GitHub, VS Code
 - 📚 **Concepts:** Object-Oriented Programming, Data Structures
-- 🌐 **Web Development:** Basic Frontend Development
 
 ## 📂 My Projects
 
@@ -47,7 +46,7 @@ Here are the technologies I'm currently learning:
 | Project Name | Description | Technologies Used |
 |-------------|-------------|------------------|
 | Profile README | My personal GitHub introduction | Markdown, GitHub |
-| *Future Project 1* | *Description coming soon* | *Python, HTML* |
+| *AICT-PROJECT* | *Restraunt Website* | *HTML , CSS* |
 | *Future Project 2* | *Description coming soon* | *JavaScript, CSS* |
 
 ## 📊 GitHub Stats
