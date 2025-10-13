@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Haseeb!
+:wave: Hello, I'm Haseeb!
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📖 Table of Contents
+ :book: Table of Contents
 - [About Me](#about-me)
 - [Skills](#-skills)
 - [My Projects](#-my-projects)
@@ -25,37 +25,36 @@ I'm an aspiring Data Scientist passionate about uncovering insights from data an
 **Interests:** Machine Learning, Data Analysis, Statistical Modeling, Data Visualization  
 **Goals:** Become a Data Scientist and contribute to AI-driven solutions that solve real-world problems
 
-## 🛠️ Skills
+:hammer_and_wrench: Skills
 
 Here are the technologies I'm currently learning:
 
-- 💻 **Programming Languages:** Python, C++, HTML/CSS
-- 🔧 **Tools & Technologies:** Git, GitHub, VS Code
-- 📚 **Concepts:** Object-Oriented Programming, Data Structures
+- :computer: **Programming Languages:** Python, C++, HTML/CSS
+- :wrench: **Tools & Technologies:** Git, GitHub, VS Code
+- :books: **Concepts:** Object-Oriented Programming, Data Structures
 
-## 📂 My Projects
+:file_folder: My Projects
 
 > Here are some repositories I'm working on:
 
-### 🔗 My Repository Links:
+:link: My Repository Links:
 1. **[Haseeb0910](https://github.com/Haseeb0910/Haseeb0910)** - My GitHub profile README (you're looking at it!)
-2. **[my-first-repo](https://github.com/Haseeb0910/my-first-repo.git)**
-3. **[AICT-Project-](https://github.com/Haseeb0910/AICT-Project-.git)**
+2. **[my-first-repo](https://github.com/Haseeb0910/my-first-repo.git)** - My first repository for learning Git and GitHub
+3. **[AICT-Project-](https://github.com/Haseeb0910/AICT-Project-.git)** - Restaurant website project using HTML and CSS
 
-### 📊 Projects Table
+:bar_chart: Projects Table
 | Project Name | Description | Technologies Used |
 |-------------|-------------|------------------|
 | Profile README | My personal GitHub introduction | Markdown, GitHub |
 | *AICT-PROJECT* | *Restraunt Website* | *HTML , CSS* |
-| *Future Project 2* | *Description coming soon* | *JavaScript, CSS* |
 
-## 📊 GitHub Stats
+:bar_chart: GitHub Stats
 
 ![Haseeb's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Haseeb0910&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Haseeb0910&layout=compact&theme=radical)
 
-## ✅ Goals Checklist
+:white_check_mark: Goals Checklist
 
 Here's what I'm currently working on:
 
@@ -68,13 +67,13 @@ Here's what I'm currently working on:
 - [ ] Learn about APIs and how to use them
 - [ ] Understand database concepts
 
-## ✨ Contact Me
+:sparkles: Contact Me
 
 Let's connect! Feel free to reach out:
 
-- 📧 **Email:** [haseeburrehman1098@gmail.com]
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/]
+- :email: **Email:** [haseeburrehman1098@gmail.com]
+- :briefcase: **LinkedIn:** [https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/]
 
 ---
 
-⭐ *Don't forget to star my repositories if you find them interesting!*
+:star: *Don't forget to star my repositories if you find them interesting!*
