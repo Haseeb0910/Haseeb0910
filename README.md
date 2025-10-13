@@ -14,7 +14,7 @@
 - [Goals](#goals)
 - [Contact](#contact)
 
-## About Me
+## 👤 About Me
 
    **Muhammad Haseeb ur Rehman**  
 🎓 **University of the Punjab** - Data Science
