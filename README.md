@@ -24,9 +24,20 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 
 ## Skills
 
-:computer: **Programming Languages:** Python, C++, HTML/CSS  
-**Tools & Technologies:** Git, GitHub, VS Code  
-**Core Concepts:** Object-Oriented Programming, Data Structures, Statistical Analysis
+**Programming & Development**
+- **Python** - Data analysis, scripting, and automation
+- **C++** - Object-oriented programming and algorithms
+- **HTML/CSS** - Web development and responsive design
+
+**Tools & Technologies**
+- **Version Control** - Git & GitHub for collaborative development
+- **Development Environment** - VS Code with essential extensions
+- **Data Analysis** - Pandas, NumPy, and data visualization libraries
+
+**Technical Concepts**
+- **Object-Oriented Programming** - Design patterns and principles
+- **Data Structures** - Arrays, linked lists, trees, and algorithms
+- **Statistical Analysis** - Descriptive statistics and probability
 
 ## Projects
 
