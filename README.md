@@ -44,15 +44,13 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 ## Projects
 
 ### Repository Links
-1. **📝 GitHub Profile README** - Professional profile documentation
-2. **🍽️ AICT Restaurant Project** - Web development project implementing restaurant website functionality
-3. **🎮 Tic Tac Toe Game** - Interactive console based game implementation
-4. **🏨 Hotel Management System** - Comprehensive hotel operations management application
+1. [:fork_and_knife: AICT Restaurant Project](https://github.com/Haseeb0910/AICT-Project-) - Web development project implementing restaurant website functionality
+2. [:game_die: Tic Tac Toe Game](https://github.com/Haseeb0910/Tic-Tac-Toe) - Interactive console based game implementation
+3. [:hotel: Hotel Management System](https://github.com/Haseeb0910/Hotel-Management-System) - Comprehensive hotel operations management application
 
 ### Project Overview
 | Project | Description | Technologies |
 |---------|-------------|-------------|
-| GitHub Profile | Professional portfolio documentation | Markdown, GitHub |
 | Restaurant Website | Interactive web application | HTML, CSS |
 | Tic Tac Toe | Console based game with player vs computer functionality | C++ |
 | Hotel Management System | Console Based for hotel operations management | C++ |
