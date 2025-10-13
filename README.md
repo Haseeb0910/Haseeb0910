@@ -44,7 +44,7 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 ### Repository Links
 1. [:memo: GitHub Profile README](https://github.com/Haseeb0910/Haseeb0910) - Professional profile documentation
 2. [:fork_and_knife: AICT Restaurant Project](https://github.com/Haseeb0910/AICT-Project-) - Web development project implementing restaurant website functionality
-3. [:game_die: Tic Tac Toe Game](git@github.com:Haseeb0910/Tic-Tac-Toe.git) - Interactive command-line game implementation
+3. [:game_die: Tic Tac Toe Game](https://github.com/Haseeb0910/Tic-Tac-Toe#) - Interactive command-line game implementation
 
 ### Project Overview
 | Project | Description | Technologies |
