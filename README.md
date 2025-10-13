@@ -2,7 +2,7 @@
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
-*"Code is like humor. When you have to explain it, it's bad." - Cory House*
+*"The expert in anything was once a beginner." - Helen Hayes*
 
 ---
 
@@ -16,24 +16,23 @@
 
 ## About Me
 
-**Full Name:** Haseeb  
-**University:** Studying Computer Science  
-**Department:** Software Engineering
+**Full Name:** Muhammad Haseeb ur Rehman  
+**University:** University of the Punjab
+**Department:** Data Science
 
-I'm a passionate beginner developer exploring the world of programming! I love learning new technologies and building projects that solve real-world problems. My journey started with curiosity about how websites and apps work, and now I'm diving deep into coding.
+I'm an aspiring Data Scientist passionate about uncovering insights from data and building intelligent solutions. My journey began with curiosity about how data shapes our digital world, from recommendation systems to predictive analytics. I enjoy transforming raw data into meaningful stories and actionable insights.
 
-**Interests:** Web Development, Python Programming, Open Source  
-**Goals:** Become a full-stack developer and contribute to meaningful projects
+**Interests:** Machine Learning, Data Analysis, Statistical Modeling, Data Visualization  
+**Goals:** Become a Data Scientist and contribute to AI-driven solutions that solve real-world problems
 
 ## 🛠️ Skills
 
 Here are the technologies I'm currently learning:
 
-- 💻 **Programming Languages:** Python, JavaScript, HTML/CSS
+- 💻 **Programming Languages:** Python, C++, HTML/CSS
 - 🔧 **Tools & Technologies:** Git, GitHub, VS Code
 - 📚 **Concepts:** Object-Oriented Programming, Data Structures
 - 🌐 **Web Development:** Basic Frontend Development
-- 🗄️ **Databases:** Learning SQL basics
 
 ## 📂 My Projects
 
@@ -41,8 +40,8 @@ Here are the technologies I'm currently learning:
 
 ### 🔗 My Repository Links:
 1. **[Haseeb0910](https://github.com/Haseeb0910/Haseeb0910)** - My GitHub profile README (you're looking at it!)
-2. *[Add your second repository link here]*
-3. *[Add your third repository link here]*
+2. **[my-first-repo](https://github.com/Haseeb0910/my-first-repo.git)**
+3. **[AICT-Project-](https://github.com/Haseeb0910/AICT-Project-.git)**
 
 ### 📊 Projects Table
 | Project Name | Description | Technologies Used |
@@ -74,9 +73,8 @@ Here's what I'm currently working on:
 
 Let's connect! Feel free to reach out:
 
-- 📧 **Email:** [Add your email here]
-- 💼 **LinkedIn:** [Add your LinkedIn profile link here]
-- 🌐 **Portfolio:** [Add your portfolio website here]
+- 📧 **Email:** [haseeburrehman1098@gmail.com]
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/]
 
 ---
 
