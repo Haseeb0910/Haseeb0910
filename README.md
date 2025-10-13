@@ -1,4 +1,4 @@
-:wave:  # Hi, I'm Muhammad Haseeb ur Rehman
+:wave:   Hi, I'm Muhammad Haseeb ur Rehman
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
@@ -16,7 +16,7 @@
 
 ## About Me
 
-**Muhammad Haseeb ur Rehman**  
+   **Muhammad Haseeb ur Rehman**  
 🎓 **University of the Punjab** - Data Science
 
 Aspiring Data Scientist with a strong foundation in data analysis and machine learning principles. Passionate about transforming complex datasets into actionable insights and building intelligent solutions. Currently focused on developing expertise in predictive modeling and data-driven decision making.
