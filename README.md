@@ -1,6 +1,6 @@
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
-*"The expert in anything was once a beginner." - Helen Hayes*
+*"Programming isn't about what you know; it's about what you can figure out." - Chris Pine*
 
 ---
 
