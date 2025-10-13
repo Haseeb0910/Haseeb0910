@@ -1,4 +1,4 @@
-:wave: Hello, I'm Haseeb!
+:wave: ## Hello, I'm Haseeb!
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
@@ -6,7 +6,7 @@
 
 ---
 
- :book: Table of Contents
+ :book: ### Table of Contents
 - [About Me](#about-me)
 - [Skills](#-skills)
 - [My Projects](#-my-projects)
