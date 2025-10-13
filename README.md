@@ -1,4 +1,4 @@
-:wave:   Hi, I'm Muhammad Haseeb ur Rehman
+ ## 👋Hi, I'm Muhammad Haseeb ur Rehman
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
@@ -6,7 +6,7 @@
 
 ---
 
-## Table of Contents
+## 📚 Table of Contents
 - [About Me](#about-me)
 - [Skills](#skills)
 - [Projects](#projects)
@@ -24,7 +24,7 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 **Interests:** Machine Learning, Statistical Analysis, Data Visualization, Predictive Modeling  
 **Career Goals:** Data Scientist specializing in AI-driven solutions for real-world challenges
 
-## Skills
+## 🛠️ Skills
 
 **Programming & Development**
 - **Python** - Data analysis, scripting, and automation
