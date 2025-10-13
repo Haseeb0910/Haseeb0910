@@ -41,27 +41,27 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 - **Data Structures** - Arrays, linked lists, trees, and algorithms
 - **Statistical Analysis** - Descriptive statistics and probability
 
-## Projects
+## 🚀 Projects
 
 ### Repository Links
 1. [:fork_and_knife: AICT Restaurant Project](https://github.com/Haseeb0910/AICT-Project-) - Web development project implementing restaurant website functionality
 2. [:game_die: Tic Tac Toe Game](https://github.com/Haseeb0910/Tic-Tac-Toe) - Interactive console based game implementation
 3. [:hotel: Hotel Management System](https://github.com/Haseeb0910/Hotel-Management-System) - Comprehensive hotel operations management application
 
-### Project Overview
+### 💼 Project Overview
 | Project | Description | Technologies |
 |---------|-------------|-------------|
 | Restaurant Website | Interactive web application | HTML, CSS |
 | Tic Tac Toe | Console based game with player vs computer functionality | C++ |
 | Hotel Management System | Console Based for hotel operations management | C++ |
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 ![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=Haseeb0910&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Haseeb0910&layout=compact&theme=radical)
 
-## Goals
+## 🥅 Goals
 
 **Current Learning Objectives:**
 - ✅ Develop professional GitHub profile
@@ -73,7 +73,7 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 - ◻️ Implement API integration projects
 - ◻️ Master database management systems
 
-## Contact
+## 📞 Contact
 
 📧 **Email:** haseeburrehman1098@gmail.com  
 **LinkedIn:** [Haseeb Ur Rehman](https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/)
