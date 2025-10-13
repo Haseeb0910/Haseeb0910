@@ -1,3 +1,5 @@
+# Hello, I'm Muhammad Haseeb ur Rehman
+
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
 *"Programming isn't about what you know; it's about what you can figure out." - Chris Pine*
@@ -15,11 +17,11 @@
 ## About Me
 
 **Muhammad Haseeb ur Rehman**  
-:mortar_board: **University of the Punjab** - Data Science
+🎓 **University of the Punjab** - Data Science
 
 Aspiring Data Scientist with a strong foundation in data analysis and machine learning principles. Passionate about transforming complex datasets into actionable insights and building intelligent solutions. Currently focused on developing expertise in predictive modeling and data-driven decision making.
 
-:mag: **Interests:** Machine Learning, Statistical Analysis, Data Visualization, Predictive Modeling  
+**Interests:** Machine Learning, Statistical Analysis, Data Visualization, Predictive Modeling  
 **Career Goals:** Data Scientist specializing in AI-driven solutions for real-world challenges
 
 ## Skills
@@ -42,18 +44,18 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 ## Projects
 
 ### Repository Links
-1. [:memo: GitHub Profile README](https://github.com/Haseeb0910/Haseeb0910) - Professional profile documentation
-2. [:fork_and_knife: AICT Restaurant Project](https://github.com/Haseeb0910/AICT-Project-) - Web development project implementing restaurant website functionality
-3. [:game_die: Tic Tac Toe Game](https://github.com/Haseeb0910/Tic-Tac-Toe) - Interactive console based game implementation
-4. [:hotel: Hotel Management System](https://github.com/Haseeb0910/Hotel-Management-System) - Comprehensive hotel operations management application
+1. **📝 GitHub Profile README** - Professional profile documentation
+2. **🍽️ AICT Restaurant Project** - Web development project implementing restaurant website functionality
+3. **🎮 Tic Tac Toe Game** - Interactive console based game implementation
+4. **🏨 Hotel Management System** - Comprehensive hotel operations management application
 
 ### Project Overview
 | Project | Description | Technologies |
 |---------|-------------|-------------|
-| :memo: GitHub Profile | Professional portfolio documentation | Markdown, GitHub |
-| :fork_and_knife: Restaurant Website | Interactive web application | HTML, CSS |
-| :game_die: Tic Tac Toe | Console based game with player vs computer functionality | C++ |
-| :hotel: Hotel Management System | Console Based for hotel operations management | c++ |
+| GitHub Profile | Professional portfolio documentation | Markdown, GitHub |
+| Restaurant Website | Interactive web application | HTML, CSS |
+| Tic Tac Toe | Console based game with player vs computer functionality | C++ |
+| Hotel Management System | Console Based for hotel operations management | C++ |
 
 ## GitHub Stats
 
@@ -64,20 +66,20 @@ Aspiring Data Scientist with a strong foundation in data analysis and machine le
 ## Goals
 
 **Current Learning Objectives:**
-- :white_check_mark: Develop professional GitHub profile
-- :white_check_mark: Master Markdown documentation
-- :black_square_button: Complete Python data analysis project
-- :black_square_button: Advance web development capabilities
-- :black_square_button: Contribute to open-source community
-- :black_square_button: Build comprehensive portfolio website
-- :black_square_button: Implement API integration projects
-- :black_square_button: Master database management systems
+- ✅ Develop professional GitHub profile
+- ✅ Master Markdown documentation
+- ◻️ Complete Python data analysis project
+- ◻️ Advance web development capabilities
+- ◻️ Contribute to open-source community
+- ◻️ Build comprehensive portfolio website
+- ◻️ Implement API integration projects
+- ◻️ Master database management systems
 
 ## Contact
 
-:email: **Email:** haseeburrehman1098@gmail.com  
+📧 **Email:** haseeburrehman1098@gmail.com  
 **LinkedIn:** [Haseeb Ur Rehman](https://www.linkedin.com/in/haseeb-ur-rehman-9a5aa5295/)
 
 ---
 
-:star: *Exploring the intersection of data and innovation*
+*Exploring the intersection of data and innovation*
