@@ -2,7 +2,7 @@
 
 ![Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
-*"Programming isn't about what you know; it's about what you can figure out." - Chris Pine*
+> *"Programming isn't about what you know; it's about what you can figure out." - Chris Pine*
 
 ---
 
