@@ -4,17 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Data+Science+Student+at+PUCIT;I+build+ML%2C+RAG+and+AI+agent+apps;Python+Automation+%26+Web+Scraping;Open+to+freelance+work" alt="Data Science student building ML, RAG and automation projects" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/haseeburrehman1098)
-[![Fiverr](https://img.shields.io/badge/Fiverr-Hire_me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/haseebautomates)
-[![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haseeburrehman1098@gmail.com)
-
 </div>
 
 I turn ideas into working apps, from raw data to a demo you can click. Currently studying **Data Science at PUCIT, University of the Punjab**.
 
 ## 🚀 Featured Projects
 
-### 🎫 [Support Ticket AI](https://github.com/Haseeb0910/support-ticket-agent)
+### 🎫 [Support Ticket AI](https://github.com/Haseeb0910/support-ticket-agent) · [▶ Live demo](https://support-ticket-agent-ezn7896gkxdudduthzvw9a.streamlit.app/)
 Predicts ticket priority, finds similar past cases, then either auto-resolves the ticket or drafts an escalation for a human.
 
 `scikit-learn` `LangGraph` `FAISS` `Groq` `SQLite` `Streamlit`
@@ -82,10 +78,13 @@ Move the sliders and watch linear regression learn, built without scikit-learn.
 
 ## 🤝 Work With Me
 
-I offer **Python automation, web scraping, data analysis and RAG/AI chatbots**.
+I offer **Python automation, web scraping, data analysis and RAG/AI chatbots**. Have a task you'd like to automate? Let's talk.
 
 <div align="center">
 
-**Have a task you'd like to automate? [Let's talk →](https://www.fiverr.com/haseebautomates)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/haseeburrehman1098)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire_me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/haseebautomates)
+
+📧 **Email:** haseeburrehman1098@gmail.com
 
 </div>
